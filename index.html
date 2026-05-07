@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>母亲节快乐 - 送给最美的妈妈</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            background-color: #ffe8ee;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        /* 居中大爱心 */
+        .heart {
+            width: 200px;
+            height: 180px;
+            background: #ff4d6d;
+            position: relative;
+            transform: rotate(-45deg);
+            box-shadow: 0 0 30px #ff4d6d;
+            animation: beat 1s infinite alternate;
+        }
+        .heart::before,
+        .heart::after {
+            content: "";
+            width: 200px;
+            height: 200px;
+            background: #ff4d6d;
+            border-radius: 50%;
+            position: absolute;
+        }
+        .heart::before {
+            top: -100px;
+            left: 0;
+        }
+        .heart::after {
+            top: 0;
+            right: -100px;
+        }
+        @keyframes beat {
+            from {transform: rotate(-45deg) scale(1);}
+            to {transform: rotate(-45deg) scale(1.1);}
+        }
+        h1 {
+            margin-top: 80px;
+            color: #d6336c;
+            text-align: center;
+        }
+        p {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #b02e54;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="heart"></div>
+    <h1>母亲节快乐！</h1>
+    <p>祝全世界最好的妈妈 平安喜乐 永远美丽 ❤️</p>
+</body>
+</html>
+
